@@ -8,6 +8,8 @@ import urllib.request
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
+import utils.transport
+import utils.session
 ENDPOINT = os.environ.get("FLOCI_ENDPOINT", "http://localhost:4566").rstrip("/")
 RUNNERS_DIR = Path(os.environ.get("CODE_EVAL_RUNNERS_DIR", "/opt/code-eval-runners"))
 BUILD_DIR = Path(os.environ.get("CODE_EVAL_RUNNERS_BUILD_DIR", "/tmp/code-eval-runners"))
